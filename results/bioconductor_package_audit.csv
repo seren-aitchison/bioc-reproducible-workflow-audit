@@ -1,0 +1,5 @@
+"package","installed","version"
+"ggplot2",TRUE,"4.0.5"
+"SummarizedExperiment",FALSE,NA
+"SingleCellExperiment",FALSE,NA
+"GenomicRanges",FALSE,NA
